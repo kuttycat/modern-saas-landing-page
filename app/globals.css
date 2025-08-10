@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global theme */
+:root {
+  --background: #0f0f0f;
+  --foreground: #ffffff;
+}
+
+/* Dark mode (optional) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f0f0f;
+    --foreground: #ffffff;
+  }
+}
+
+body {
+  @apply bg-gradient-to-b from-orange-800 to-orange-900 text-white font-sans;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Headings */
+h1, h2, h3 {
+  @apply font-extrabold;
+}
+
+/* Buttons */
+button {
+  @apply transition-colors duration-300;
+}
+
+/* Card styling */
+.card {
+  @apply bg-white/10 rounded-xl border border-white/20 p-6 shadow-lg hover:bg-white/20 transition;
+}
